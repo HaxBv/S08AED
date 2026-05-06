@@ -4,6 +4,8 @@ using System.Collections.Generic;
 
 public class GameManager : MonoBehaviour
 {
+    #region Class07
+    /*
     //public MyQueue<string> BankQueue = new();
     public static GameManager instance;
 
@@ -63,8 +65,15 @@ public class GameManager : MonoBehaviour
     public void Count()
     {
         Debug.Log(priorityQueue.Count);
-    }
+    }*/
+    #endregion
+    public DataBaseEntities dataBaseEntities;
 
+    [Button]
+    public void Instanciar(Rarity rarity, Vector3 newPos)
+    {
+        dataBaseEntities.InstantiateEntity(rarity, newPos);
+    }
 
 
 }

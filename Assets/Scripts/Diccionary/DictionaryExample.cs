@@ -9,11 +9,14 @@ public class DictionaryExample : MonoBehaviour
 
     void Start()
     {
+        //Forma Insegura de agregar
         pokemones.Add(1,"Bulbasur");
         pokemones.Add(354, "Bannete");
         pokemones.Add(85, "Dodrio");
 
 
+
+        //Forma Segura de agregar
         if(pokemones.TryAdd(25, "Bulbasur"))
         {
             Debug.Log("exito");
@@ -23,9 +26,11 @@ public class DictionaryExample : MonoBehaviour
             Debug.Log("error");
         }
 
+        //Forma Insegura de leer
         Debug.Log(pokemones[63]);
 
 
+        //Forma Segura de leer
         if (pokemones.TryGetValue(85, out string x))
         {
             Debug.Log(x);
